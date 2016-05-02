@@ -1,0 +1,1 @@
+http://chjin2.azurewebsites.net/blog/
